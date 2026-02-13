@@ -1,13 +1,11 @@
 import { useState, useRef } from "react";
 import { motion } from "framer-motion";
 import { Music, Play, Pause, SkipForward, SkipBack, Volume2 } from "lucide-react";
-import music1 from "/src/assets/music/loveMusic3.mp3";
-import music2 from "/src/assets/music/loveMusic4.mp3";
 import { useEffect } from "react";
 
 const playlist = [
-  { title: "Perfect", artist: "Ed Sheeran", emoji: "🎵", src: music1 },
-  { title: "All of Me", artist: "John Legend", emoji: "🎶", src: music2 },
+  { title: "Perfect", artist: "Ed Sheeran", emoji: "🎵", src: "/music/loveMusic3.mp3" },
+  { title: "All of Me", artist: "John Legend", emoji: "🎶", src: "/music/loveMusic4.mp3" },
   // { title: "A Thousand Years", artist: "Christina Perri", emoji: "💫" },
   // { title: "Thinking Out Loud", artist: "Ed Sheeran", emoji: "🌹" },
   // { title: "Can't Help Falling in Love", artist: "Elvis Presley", emoji: "💕" },
